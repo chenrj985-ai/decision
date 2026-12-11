@@ -1,8 +1,8 @@
 {
   "status": "success",
-  "beijing_time": "2026-12-11 05:55:46",
+  "beijing_time": "2026-12-12 00:21:26",
   "output_exists": true,
-  "report_size": 96552,
-  "history_file": "history/20261211_0555_46.html",
-  "github_run_id": "48656737227"
+  "report_size": 92339,
+  "history_file": "history/20261212_0021_26.html",
+  "github_run_id": "48823930163"
 }
